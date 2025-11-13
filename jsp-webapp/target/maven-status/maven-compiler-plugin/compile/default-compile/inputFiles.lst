@@ -1,0 +1,14 @@
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/util/DatabaseConnection.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/dao/OrderDAO.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/model/Product.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/model/Category.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/servlet/ProductServlet.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/dao/CategoryDAO.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/servlet/CategoryServlet.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/util/DatabaseInitializer.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/dao/ProductDAO.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/model/User.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/servlet/UserServlet.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/servlet/OrderServlet.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/model/Order.java
+/vercel/sandbox/jsp-webapp/src/main/java/com/webapp/dao/UserDAO.java
